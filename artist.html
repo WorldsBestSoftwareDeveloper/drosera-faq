@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Artist Path</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #000; /* Black background */
+      color: #f5f5f5; /* Light text */
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 2rem;
+    }
+
+    .faq-container {
+      width: 100%;
+      max-width: 800px;
+    }
+
+    h1 {
+      color: #FF6600;
+      text-align: center;
+      margin-bottom: 2rem;
+      font-size: 2rem;
+    }
+
+    .faq-item {
+      margin-bottom: 1.5rem;
+      border: 1px solid #FF6600; /* Orange border */
+      border-radius: 12px;
+      box-shadow: 0 4px 15px rgba(255, 102, 0, 0.2); /* Soft orange glow */
+      overflow: hidden;
+      transition: transform 0.2s ease;
+      background: #111; /* Dark gray card background */
+    }
+
+    .faq-item:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 6px 20px rgba(255, 102, 0, 0.35);
+    }
+
+    .faq-question {
+      width: 100%;
+      background: none;
+      border: none;
+      color: #FF6600;
+      text-align: left;
+      font-size: 1.2rem;
+      padding: 1rem 1.2rem;
+      cursor: pointer;
+      outline: none;
+      font-weight: bold;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .faq-question::after {
+      content: "+";
+      font-size: 1.5rem;
+      transition: transform 0.3s ease;
+    }
+
+    .faq-question.active::after {
+      content: "−";
+    }
+
+    .faq-answer {
+      max-height: 0;
+      overflow: hidden;
+      opacity: 0; /* start hidden */
+      transition: max-height 0.5s ease, padding 0.3s ease, opacity 0.4s ease;
+      padding: 0 1.2rem;
+      color: #ccc;
+      line-height: 1.6;
+    }
+
+    .faq-answer.open {
+      max-height: 500px; /* Big enough to slide smoothly */
+      padding: 1rem 1.2rem;
+      opacity: 1; /* fade in */
+    }
+
+    @media (max-width: 600px) {
+      h1 {
+        font-size: 1.5rem;
+      }
+      .faq-question {
+        font-size: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="faq-container">
+    <h1>Drosera FAQ- Artist Path</h1>
+
+    <div class="faq-item">
+      <button class="faq-question">What is the Artist Path?</button>
+      <div class="faq-answer">
+        <p>A track for visual creators who build Drosera's aesthetic through art, UI, and graphics.</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question">What roles are available on the Artist Path?</button>
+      <div class="faq-answer">
+        <p>I. Illustrator role II. Artisan III. Weaver IV. Visionary of the Janissaries.</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+        <button class="faq-question">How to earn the Illustrator role?</button>
+        <div class="faq-answer">
+            <p>Submit one unique piece of Drosera-themed art to the Discord art channel.</p>
+        </div>
+        </div>
+
+    <div class="faq-item">
+        <button class="faq-question">What is needed for Artisan?</button>
+        <div class="faq-answer">
+            <p>Submit original art every two weeks to the Discord art channel.</p>
+        </div>
+        </div>
+
+    <div class="faq-item">
+        <button class="faq-question">How to become a Weaver?</button>
+        <div class="faq-answer">
+            <p>Meet Artisan requirements plus get 10k+ impressions on X for Drosera art before submitting.</p>
+        </div>
+        </div>
+
+    <div class="faq-item">
+        <button class="faq-question">What is the Visionary of the Janissaries?</button>
+        <div class="faq-answer">
+            <p>Top Artist role, awarded for exceptional contributions to Drosera's visual identity.</p>
+        </div>
+        </div>
+
+    <div class="faq-item">
+        <button class="faq-question">Why join the Artist Path?</button>
+        <div class="faq-answer">
+            <p>Artists make Drosera culturally resonant, turning code into beautiful, shareable visuals.</p>
+        </div>
+        </div>
+
+    <div class="faq-item">
+        <button class="faq-question">What types of art qualify?</button>
+        <div class="faq-answer">
+            <p>Illustrations, pencil and paper, animations, UI designs, or graphics capturing Drosera's security theme.</p>
+        </div>
+        </div>
+
+    <div class="faq-item">
+        <button class="faq-question">Where to share Artist work?</button>
+        <div class="faq-answer">
+            <p>Discord art channel for submissions; X for impressions and community feedback.</p>
+        </div>
+        </div>
+
+    <div class="faq-item">
+        <button class="faq-question">Can Artists earn from contributions?</button>
+        <div class="faq-answer">
+            <p>Yes, roles lead to recognition like Weaver, potential for OG or events.</p>
+        </div>
+        </div>
+
+    <div class="faq-item">
+        <button class="faq-question">How frequent are Artist submissions?</button>
+        <div class="faq-answer">
+            <p>Bi-weekly for Artisan/Weaver to show consistency.</p>
+        </div>
+        </div>
+
+    <div class="faq-item">
+        <button class="faq-question">Tools for Artists in Drosera?</button>
+        <div class="faq-answer">
+            <p>Blender, Photoshop, or free tools like Canva; focus on Drosera-inspired themes like traps.</p>
+        </div>
+        </div>
+
+    <div class="faq-item">
+        <button class="faq-question">Can paths overlap for Artists?</button>
+        <div class="faq-answer">
+            <p>Absolutely; an Artist can also write or trap for multi-role progression.</p>
+        </div>
+        </div>
+
+    <div class="faq-item">
+        <button class="faq-question">What inspires Artist content?</button>
+        <div class="faq-answer">
+            <p>Drosera's "nervous system" metaphor, traps, or community events for visuals.</p>
+        </div>
+        </div>
+
+    <div class="faq-item">
+        <button class="faq-question">How to get impressions as an Artist?</button>
+        <div class="faq-answer">
+            <p>Post on X with #DroseraArt, tag @DroseraNetwork, and engage community.</p>
+        </div>
+        </div>
+
+    <div class="faq-item">
+        <button class="faq-question">Beginner tips for Artists?</button>
+        <div class="faq-answer">
+            <p>Start simple with one illustration; build portfolio in Discord for feedback.</p>
+        </div>
+        </div>
+
+
+  </div>
+
+  <script>
+    const questions = document.querySelectorAll(".faq-question");
+
+    questions.forEach((question) => {
+      question.addEventListener("click", () => {
+        const currentlyActive = document.querySelector(".faq-answer.open");
+        const activeQuestion = document.querySelector(".faq-question.active");
+        const answer = question.nextElementSibling;
+
+        // Close any open answer if it's not the current one
+        if (currentlyActive && currentlyActive !== answer) {
+          currentlyActive.classList.remove("open");
+          activeQuestion?.classList.remove("active");
+        }
+
+        // Toggle current one
+        answer.classList.toggle("open");
+        question.classList.toggle("active");
+      });
+    });
+  </script>
+</body>
+</html>

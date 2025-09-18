@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Writer Path</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #000; /* Black background */
+      color: #f5f5f5; /* Light text */
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 2rem;
+    }
+
+    .faq-container {
+      width: 100%;
+      max-width: 800px;
+    }
+
+    h1 {
+      color: #FF6600;
+      text-align: center;
+      margin-bottom: 2rem;
+      font-size: 2rem;
+    }
+
+    .faq-item {
+      margin-bottom: 1.5rem;
+      border: 1px solid #FF6600; /* Orange border */
+      border-radius: 12px;
+      box-shadow: 0 4px 15px rgba(255, 102, 0, 0.2); /* Soft orange glow */
+      overflow: hidden;
+      transition: transform 0.2s ease;
+      background: #111; /* Dark gray card background */
+    }
+
+    .faq-item:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 6px 20px rgba(255, 102, 0, 0.35);
+    }
+
+    .faq-question {
+      width: 100%;
+      background: none;
+      border: none;
+      color: #FF6600;
+      text-align: left;
+      font-size: 1.2rem;
+      padding: 1rem 1.2rem;
+      cursor: pointer;
+      outline: none;
+      font-weight: bold;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .faq-question::after {
+      content: "+";
+      font-size: 1.5rem;
+      transition: transform 0.3s ease;
+    }
+
+    .faq-question.active::after {
+      content: "−";
+    }
+
+    .faq-answer {
+      max-height: 0;
+      overflow: hidden;
+      opacity: 0; /* start hidden */
+      transition: max-height 0.5s ease, padding 0.3s ease, opacity 0.4s ease;
+      padding: 0 1.2rem;
+      color: #ccc;
+      line-height: 1.6;
+    }
+
+    .faq-answer.open {
+      max-height: 500px; /* Big enough to slide smoothly */
+      padding: 1rem 1.2rem;
+      opacity: 1; /* fade in */
+    }
+
+    @media (max-width: 600px) {
+      h1 {
+        font-size: 1.5rem;
+      }
+      .faq-question {
+        font-size: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="faq-container">
+    <h1>Drosera FAQ- Writer Path</h1>
+
+    <div class="faq-item">
+      <button class="faq-question">What is the Writer Path in Drosera?</button>
+      <div class="faq-answer">
+        <p>A community role track for content creators who educate and amplify Drosera's story through writing and storytelling.</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question">What roles are available on the Writer Path</button>
+      <div class="faq-answer">
+        <p>I. Scribe role II. Wordsmith role III. Bard role IV. Poet role V. Prophet of the Janissaries role </p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question">How do I earn the Scribe role?</button>
+      <div class="faq-answer">
+        <p>Submit your first Drosera thought piece or content in the Discord community-post channel.</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question">What is required for the Wordsmith role?</button>
+      <div class="faq-answer">
+        <p>Create and submit one article, one thread, and one post about Drosera in Discord.</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question">How to advance to Bard in the Writer Path?</button>
+      <div class="faq-answer">
+        <p>Post one thread weekly, one article monthly, and three posts weekly; engage by replying to Drosera accounts.</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question">What makes someone a Poet in Drosera?</button>
+      <div class="faq-answer">
+        <p>Meet Bard requirements plus create content that gains 100+ bookmarks on X.</p>
+      </div>
+    </div>
+    
+    <div class="faq-item">
+      <button class="faq-question">What is the Prophet of the Janissaries role?</button>
+      <div class="faq-answer">
+        <p>Elite Writer honor, subjectively awarded by the team for outstanding narrative contributions.</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question">Why contribute as a Writer?</button>
+      <div class="faq-answer">
+        <p>Writers shape Drosera's visibility, turning complex tech into engaging stories for broader adoption.</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question">Can Writers cross into other paths?</button>
+      <div class="faq-answer">
+        <p>Yes, roles aren't siloed; a Writer can also become an Artist or Keeper.</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question">Where to submit Writer content?</button>
+      <div class="faq-answer">
+        <p>Discord's community-post channel or X, tagging @DroseraNetwork for visibility.</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question">How often should Writers post?</button>
+      <div class="faq-answer">
+        <p>Consistently: aim for weekly threads and monthly articles to progress roles.</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question">What topics suit Writer content?</button>
+      <div class="faq-answer">
+        <p>Drosera tech, Trap examples, community events, or Ethereum security stories.</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question">Do Writers get rewards?</button>
+      <div class="faq-answer">
+        <p>Progression unlocks Discord roles; top contributors may earn OG status.</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question">How to track Writer progress?</button>
+      <div class="faq-answer">
+        <p>Check your disord profile on the discord server by sending a message on any channel and then tap your profile photo and you'll see it underneath.</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question">Can beginners start as Writers?</button>
+      <div class="faq-answer">
+        <p>Yes, Scribe is entry-level; just share one thoughtful piece to begin.</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question">What tools help Writers?</button>
+      <div class="faq-answer">
+        <p>Use X for threads, Medium for articles; focus on engaging, educational narratives.</p>
+      </div>
+    </div>
+
+
+
+
+    </div>
+
+  <script>
+    const questions = document.querySelectorAll(".faq-question");
+
+    questions.forEach((question) => {
+      question.addEventListener("click", () => {
+        const currentlyActive = document.querySelector(".faq-answer.open");
+        const activeQuestion = document.querySelector(".faq-question.active");
+        const answer = question.nextElementSibling;
+
+        // Close any open answer if it's not the current one
+        if (currentlyActive && currentlyActive !== answer) {
+          currentlyActive.classList.remove("open");
+          activeQuestion?.classList.remove("active");
+        }
+
+        // Toggle current one
+        answer.classList.toggle("open");
+        question.classList.toggle("active");
+      });
+    });
+  </script>
+</body>
+</html>

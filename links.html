@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Links</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #000; /* Black background */
+      color: #f5f5f5; /* Light text */
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 2rem;
+    }
+
+    .faq-container {
+      width: 100%;
+      max-width: 800px;
+    }
+
+    h1 {
+      color: #FF6600;
+      text-align: center;
+      margin-bottom: 2rem;
+      font-size: 2rem;
+    }
+
+    .faq-item {
+      margin-bottom: 1.5rem;
+      border: 1px solid #FF6600; /* Orange border */
+      border-radius: 12px;
+      box-shadow: 0 4px 15px rgba(255, 102, 0, 0.2); /* Soft orange glow */
+      overflow: hidden;
+      transition: transform 0.2s ease;
+      background: #111; /* Dark gray card background */
+    }
+
+    .faq-item:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 6px 20px rgba(255, 102, 0, 0.35);
+    }
+
+    .faq-question {
+      width: 100%;
+      background: none;
+      border: none;
+      color: #FF6600;
+      text-align: left;
+      font-size: 1.2rem;
+      padding: 1rem 1.2rem;
+      cursor: pointer;
+      outline: none;
+      font-weight: bold;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .faq-question::after {
+      content: "+";
+      font-size: 1.5rem;
+      transition: transform 0.3s ease;
+    }
+
+    .faq-question.active::after {
+      content: "−";
+    }
+
+    .faq-answer {
+      max-height: 0;
+      overflow: hidden;
+      opacity: 0; /* start hidden */
+      transition: max-height 0.5s ease, padding 0.3s ease, opacity 0.4s ease;
+      padding: 0 1.2rem;
+      color: #ccc;
+      line-height: 1.6;
+    }
+
+    .faq-answer.open {
+      max-height: 500px; /* Big enough to slide smoothly */
+      padding: 1rem 1.2rem;
+      opacity: 1; /* fade in */
+    }
+
+    .faq-answer a {
+        color: #f5f5f5;
+    }
+
+    @media (max-width: 600px) {
+      h1 {
+        font-size: 1.5rem;
+      }
+      .faq-question {
+        font-size: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="faq-container">
+    <h1>Drosera FAQ- Links</h1>
+
+    <div class="faq-item">
+      <button class="faq-question">What is Drosera's official website?</button>
+      <div class="faq-answer">
+        <p>Visit <a href="https://www.drosera.io/">https://www.drosera.io/</a> for the main site and app access.</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question">Where is Drosera's X (Twitter) account?</button>
+      <div class="faq-answer">
+        <p>Follow @DroseraNetwork on X: <a href="https://x.com/DroseraNetwork">https://x.com/DroseraNetwork</a> for updates and events.</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question">How to join Drosera's Discord?</button>
+      <div class="faq-answer">
+        <p>Join the community on Discord: <a href="https://discord.com/invite/szXyZSgSYg">https://discord.com/invite/szXyZSgSYg</a> for discussions and support.</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+        <button class="faq-question">Where to find Drosera's Medium articles?</button>
+        <div class="faq-answer">
+            <p>Read community and team posts on Medium via searches or linked from X; official blog at <a href="https://drosera-network.github.io/blog/">https://drosera-network.github.io/blog/</a>.</p>
+        </div>
+        </div>
+
+    <div class="faq-item">
+        <button class="faq-question">What is Drosera's GitHub repository?</button>
+        <div class="faq-answer">
+            <p>Explore code and contribute on GitHub: <a href="https://github.com/drosera-network">https://github.com/drosera-network</a>.</p>
+        </div>
+        </div>
+
+    <div class="faq-item">
+        <button class="faq-question">Where to find Drosera's LinkedIn page?</button>
+        <div class="faq-answer">
+            <p>Connect professionally on LinkedIn: <a href="https://www.linkedin.com/company/drosera-network">https://www.linkedin.com/company/drosera-network</a>.</p>
+        </div>
+        </div>
+
+    <div class="faq-item">
+        <button class="faq-question">How to access Drosera's YouTube content?</button>
+        <div class="faq-answer">
+            <p>Watch workshops and updates on YouTube, linked from Discord and X announcements.</p>
+        </div>
+        </div>
+
+    <div class="faq-item">
+        <button class="faq-question">What is the app URL for Drosera?</button>
+        <div class="faq-answer">
+            <p>Use the app at <a href="https://app.drosera.io/">https://app.drosera.io/</a> for Trap deployments and monitoring.</p>
+        </div>
+        </div>
+
+    <div class="faq-item">
+        <button class="faq-question">Where to learn about Drosera's funding?</button>
+        <div class="faq-answer">
+            <p>Details on PitchBook: <a href="https://pitchbook.com/profiles/company/571592-71">https://pitchbook.com/profiles/company/571592-71</a>.</p>
+        </div>
+        </div>
+
+
+
+  </div>
+
+  <script>
+    const questions = document.querySelectorAll(".faq-question");
+
+    questions.forEach((question) => {
+      question.addEventListener("click", () => {
+        const currentlyActive = document.querySelector(".faq-answer.open");
+        const activeQuestion = document.querySelector(".faq-question.active");
+        const answer = question.nextElementSibling;
+
+        // Close any open answer if it's not the current one
+        if (currentlyActive && currentlyActive !== answer) {
+          currentlyActive.classList.remove("open");
+          activeQuestion?.classList.remove("active");
+        }
+
+        // Toggle current one
+        answer.classList.toggle("open");
+        question.classList.toggle("active");
+      });
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Drosera Homepage</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #000; /* Black background */
+      color: #f5f5f5;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      padding: 2rem;
+    }
+
+    h1 {
+      color: #FF6600;
+      margin-bottom: 2rem;
+      text-align: center;
+      font-size: 2rem;
+    }
+
+    .grid-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 1.5rem;
+      width: 100%;
+      max-width: 1000px;
+    }
+
+    .category-box {
+      background: #111;
+      border: 1px solid #FF6600;
+      border-radius: 12px;
+      padding: 2rem;
+      text-align: center;
+      font-size: 1.2rem;
+      font-weight: bold;
+      color: #FF6600;
+      box-shadow: 0 4px 15px rgba(255, 102, 0, 0.2);
+      cursor: pointer;
+      transition: transform 0.2s ease, box-shadow 0.3s ease;
+    }
+
+    .category-box:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 20px rgba(255, 102, 0, 0.35);
+      background: #1a1a1a;
+    }
+
+    @media (max-width: 600px) {
+      h1 {
+        font-size: 1.5rem;
+      }
+      .category-box {
+        font-size: 1rem;
+        padding: 1.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+    <h1>Welcome to your drosera all in one faq</h1>
+  <h1>Choose Your Path</h1>
+
+  <div class="grid-container">
+    <div class="category-box" data-link="gk.html">Zero Knowledge</div>
+    <div class="category-box" data-link="writer.html">Writer Path</div>
+    <div class="category-box" data-link="artist.html">Artist Path</div>
+    <div class="category-box" data-link="keeper.html">Keeper Path</div>
+    <div class="category-box" data-link="trapper.html">Trapper Path</div>
+    <div class="category-box" data-link="links.html">Links</div>
+  </div>
+
+  <script>
+    // Make boxes clickable
+    document.querySelectorAll(".category-box").forEach(box => {
+      box.addEventListener("click", () => {
+        const link = box.getAttribute("data-link");
+        window.location.href = link;
+      });
+    });
+  </script>
+</body>
+</html>

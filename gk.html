@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zero Knowledge</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #000; /* Black background */
+      color: #f5f5f5; /* Light text */
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 2rem;
+    }
+
+    .faq-container {
+      width: 100%;
+      max-width: 800px;
+    }
+
+    h1 {
+      color: #FF6600;
+      text-align: center;
+      margin-bottom: 2rem;
+      font-size: 2rem;
+    }
+
+    .faq-item {
+      margin-bottom: 1.5rem;
+      border: 1px solid #FF6600; /* Orange border */
+      border-radius: 12px;
+      box-shadow: 0 4px 15px rgba(255, 102, 0, 0.2); /* Soft orange glow */
+      overflow: hidden;
+      transition: transform 0.2s ease;
+      background: #111; /* Dark gray card background */
+    }
+
+    .faq-item:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 6px 20px rgba(255, 102, 0, 0.35);
+    }
+
+    .faq-question {
+      width: 100%;
+      background: none;
+      border: none;
+      color: #FF6600;
+      text-align: left;
+      font-size: 1.2rem;
+      padding: 1rem 1.2rem;
+      cursor: pointer;
+      outline: none;
+      font-weight: bold;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .faq-question::after {
+      content: "+";
+      font-size: 1.5rem;
+      transition: transform 0.3s ease;
+    }
+
+    .faq-question.active::after {
+      content: "−";
+    }
+
+    .faq-answer {
+      max-height: 0;
+      overflow: hidden;
+      opacity: 0; /* start hidden */
+      transition: max-height 0.5s ease, padding 0.3s ease, opacity 0.4s ease;
+      padding: 0 1.2rem;
+      color: #ccc;
+      line-height: 1.6;
+    }
+
+    .faq-answer.open {
+      max-height: 500px; /* Big enough to slide smoothly */
+      padding: 1rem 1.2rem;
+      opacity: 1; /* fade in */
+    }
+
+    @media (max-width: 600px) {
+      h1 {
+        font-size: 1.5rem;
+      }
+      .faq-question {
+        font-size: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="faq-container">
+    <h1>Drosera FAQ- Zero Knowledge(ZK)</h1>
+
+    <div class="faq-item">
+      <button class="faq-question">What is Drosera?</button>
+      <div class="faq-answer">
+        <p>Drosera is a decentralized incident response protocol for Ethereum, acting like an immune system to detect and mitigate smart contract exploits in real time.</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question">What is a Trap?</button>
+      <div class="faq-answer">
+        <p>A Trap is a Solidity contract that monitors on-chain data via off-chain logic and triggers on-chain protective responses when suspicious activity is detected.</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question">What problems does Drosera solve?</button>
+      <div class="faq-answer">
+        <p>It reduces the cost and complexity of building monitoring systems and mitigates DeFi exploits by providing decentralized emergency response infrastructure.</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question">Who are Operators?</button>
+      <div class="faq-answer">
+        <p>Operators run Drosera clients to monitor traps and execute protective actions when conditions are met, ensuring decentralized responsiveness.</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question">How effective is it?</button>
+      <div class="faq-answer">
+        <p>Drosera is designed to detect and contain most known exploit patterns, potentially preventing billions in losses across Ethereum protocols.</p>
+      </div>
+    </div>
+
+  <div class="faq-item">
+      <button class="faq-question">Does a Drosera Operator need to be an Ethereum Validator?</button>
+      <div class="faq-answer">
+        <p>No, but using your own validator can reduce latency by avoiding third-party RPCs.</p>
+      </div>
+    </div>
+
+  <div class="faq-item">
+      <button class="faq-question">How do protocol owners grant Drosera access to emergency functions?</button>
+      <div class="faq-answer">
+        <p> Via a simple require statement in smart contracts checking the caller is the trusted Trap contract.</p>
+      </div>
+    </div>
+
+  <div class="faq-item">
+      <button class="faq-question">What percentage of exploits can Drosera detect and mitigate?</button>
+      <div class="faq-answer">
+        <p>It covers the majority based on historical data, approaching 90% efficacy for containment, potentially saving billions in losses.</p>
+      </div>
+    </div>
+
+  <div class="faq-item">
+      <button class="faq-question">How effective is Drosera at preventing exploits?</button>
+      <div class="faq-answer">
+        <p>It focuses on containment and mitigation via decentralized automation, not prevention, to avoid centralization risks.</p>
+      </div>
+    </div>
+
+  <div class="faq-item">
+      <button class="faq-question">What is the role of the community in Drosera?</button>
+      <div class="faq-answer">
+        <p>Community members contribute via paths like writing, art, keeping, and trapping to build and secure the ecosystem.</p>
+      </div>
+    </div>
+
+  <div class="faq-item">
+      <button class="faq-question">When was Drosera launched?</button>
+      <div class="faq-answer">
+        <p>Key developments include testnet in 2024, with mainnet timeline targeted for late 2025.</p>
+      </div>
+    </div>
+
+  <div class="faq-item">
+      <button class="faq-question">How can I join the Drosera community?</button>
+      <div class="faq-answer">
+        <p>Join Discord or Telegram via official links, participate in workshops, and contribute to earn roles.</p>
+      </div>
+    </div>
+
+  </div>
+
+  <script>
+    const questions = document.querySelectorAll(".faq-question");
+
+    questions.forEach((question) => {
+      question.addEventListener("click", () => {
+        const currentlyActive = document.querySelector(".faq-answer.open");
+        const activeQuestion = document.querySelector(".faq-question.active");
+        const answer = question.nextElementSibling;
+
+        // Close any open answer if it's not the current one
+        if (currentlyActive && currentlyActive !== answer) {
+          currentlyActive.classList.remove("open");
+          activeQuestion?.classList.remove("active");
+        }
+
+        // Toggle current one
+        answer.classList.toggle("open");
+        question.classList.toggle("active");
+      });
+    });
+  </script>
+</body>
+</html>
